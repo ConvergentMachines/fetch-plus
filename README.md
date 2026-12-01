@@ -4,6 +4,9 @@
 [![bundle][bundle-src]][bundle-href]
 [![License][license-src]][npm-version-href]
 
+> [!IMPORTANT]
+> 🚀 **Fetch+ is transitioning from "@webqit/fetch-plus" to "@convergentmachines/fetch-plus".**
+
 Fetch+ extends the web’s request/response model and its core primitives to support more ambitious application development.
 Fetch+ introduces:
 
